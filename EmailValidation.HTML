@@ -1,0 +1,50 @@
+<!-- <html>
+    <head><title>Email Validation</title></head>
+    <script>
+        function validate(){
+            var Email=document.getElementById("text").value;
+            var regex=/^([a-zA-Z0-9\._]+)@([a-zA-z0-9]+.([a-z])+)(.[a-z]+)?$/
+            if(regex.text(mail)){
+                alert("You have provided a valid Email ID");
+                return true;
+            }
+            else{
+                alert("sorry! Incorrect Email ID");
+                return false;
+            }
+        }
+    </script>
+    <body>
+        <form>
+            <input id="text" placeholder="Email" type="text"><br><br>
+            <button onclick="validate()" type="button">submit</button>
+        </form>
+    </body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Validation</title>
+    <script>
+        function validate() {
+            var Email = document.getElementById("text").value;
+            var regex = /^([a-zA-Z0-9._]+)@([a-zA-Z0-9]+\.[a-zA-Z]+)(\.[a-zA-Z]+)?$/;
+
+            if (regex.test(Email)) {
+                alert("You have provided a valid Email ID");
+                return true;
+            } else {
+                alert("Sorry! Incorrect Email ID");
+                return false;
+            }
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <input id="text" placeholder="Email" type="text"><br><br>
+        <button onclick="validate()" type="button">Submit</button>
+    </form>
+</body>
+</html>
